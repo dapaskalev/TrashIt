@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "929127453758",
+    "project_id": "trashit-b5eb9",
+    "storage_bucket": "trashit-b5eb9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:929127453758:android:4fc72f010cd81bf0cb2d6f",
+        "android_client_info": {
+          "package_name": "com.example.trashit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzJWsz5jN2EEDjGBmxBllqZqE4v12cm5A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
